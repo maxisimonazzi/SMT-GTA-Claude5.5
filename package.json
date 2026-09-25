@@ -1,0 +1,20 @@
+{
+  "name": "tucuman-gta",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Juego estilo GTA en San Miguel de Tucumán (navegador, Three.js)",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "watch": "node tools/build.mjs --watch",
+    "map": "node tools/build-map.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "clipper-lib": "^6.4.2",
+    "earcut": "^3.2.3",
+    "esbuild": "^0.28.2",
+    "pngjs": "^7.0.0",
+    "three": "^0.186.1"
+  }
+}
