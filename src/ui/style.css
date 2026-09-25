@@ -1,0 +1,28 @@
+:root {
+  --ink: #f4f1ea;
+  --ink-dim: #b9b4a8;
+  --panel: rgba(12, 14, 18, 0.78);
+  --panel-solid: #111418;
+  --line: rgba(255, 255, 255, 0.12);
+  --accent: #ff4f8b;      /* rosa lapacho */
+  --accent-2: #ffc94a;    /* amarillo marcador */
+  --good: #6ee37a;
+  --bad: #ff5a4f;
+  --font: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0d10; color: var(--ink); font-family: var(--font); }
+#app { position: fixed; inset: 0; }
+#game-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.screen { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 50; }
+#loading { background: radial-gradient(1200px 600px at 30% 20%, #2a1d2a 0%, #0b0d10 60%); }
+.load-box { width: min(520px, 90vw); text-align: left; }
+.brand { display: flex; flex-direction: column; line-height: 0.9; margin-bottom: 10px; }
+.brand-top { font-size: 92px; font-weight: 700; letter-spacing: 2px; color: var(--ink); text-shadow: 4px 4px 0 var(--accent); }
+.brand-sub { font-size: 30px; letter-spacing: 8px; text-transform: uppercase; color: var(--accent-2); }
+.load-city { color: var(--ink-dim); letter-spacing: 3px; text-transform: uppercase; font-size: 14px; margin: 14px 0 26px; }
+.bar { height: 6px; background: rgba(255,255,255,0.1); border-radius: 3px; overflow: hidden; }
+#load-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width .25s; }
+#load-text { margin-top: 10px; font-size: 14px; color: var(--ink-dim); min-height: 1.4em; }
+.hidden { display: none !important; }
+#debug { position: absolute; left: 8px; top: 8px; z-index: 40; font: 12px/1.35 Consolas, monospace; background: rgba(0,0,0,.55); padding: 6px 8px; border-radius: 4px; pointer-events: none; white-space: pre; }
