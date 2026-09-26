@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>SMT — Ciudad Abierta</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Juego de mundo abierto en San Miguel de Tucumán (navegador, Three.js). Mapa: © OpenStreetMap contributors.">
+  <link rel="stylesheet" href="dist/game.css">
+</head>
+<body>
+  <div id="app">
+    <div id="loading" class="screen">
+      <div class="load-box">
+        <div class="brand"><span class="brand-top">SMT</span><span class="brand-sub">Ciudad Abierta</span></div>
+        <div class="load-city">San Miguel de Tucumán</div>
+        <div class="bar"><div id="load-bar"></div></div>
+        <div id="load-text">Cargando datos del mapa…</div>
+        <noscript>Este juego necesita JavaScript habilitado.</noscript>
+      </div>
+    </div>
+  </div>
+  <script src="dist/map-data.js"></script>
+  <script src="dist/photo-data.js"></script>
+  <script src="dist/tex-data.js"></script>
+  <script src="dist/facade-data.js"></script>
+  <script src="dist/game.js"></script>
+</body>
+</html>
