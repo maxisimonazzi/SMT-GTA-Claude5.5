@@ -1,0 +1,48 @@
+# Créditos
+
+- Mapa: © colaboradores de OpenStreetMap, bajo licencia ODbL.
+- Huellas de edificios: Microsoft Global ML Building Footprints, bajo licencia ODbL.
+- Relieve: Terrain Tiles en AWS Open Data (Mapzen, SRTM).
+- Motor 3D: Three.js (licencia MIT).
+- La imagen satelital (Esri World Imagery) se usó solo como guía visual. No está incluida en el juego.
+- **Fotos de fachadas incluidas en el juego (dist/photo-data.js), rectificadas y recortadas a partir de estos archivos de Wikimedia Commons.** Las texturas derivadas de fotos CC BY-SA se comparten bajo la misma licencia.
+- Casa de Gobierno: [Frente de la Casa de Gobierno de Tucumán.jpg](https://commons.wikimedia.org/wiki/File:Frente_de_la_Casa_de_Gobierno_de_Tucum%C3%A1n.jpg) — Dario Alpern — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Catedral: [Catedral - panoramio (29).jpg](https://commons.wikimedia.org/wiki/File:Catedral_-_panoramio_(29).jpg) — Gervacio Rosales — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- Casa Histórica (segunda foto): [CasadeTucuman-julio2023 01.jpg](https://commons.wikimedia.org/wiki/File:CasadeTucuman-julio2023_01.jpg) — Ezarate — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Basílica de San Francisco: [Iglesia de san francisco - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Iglesia_de_san_francisco_-_panoramio.jpg) — Gervacio Rosales — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- Casa Histórica: [CasadeTucuman-julio2023 02.jpg](https://commons.wikimedia.org/wiki/File:CasadeTucuman-julio2023_02.jpg) — Ezarate — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Teatro San Martín: [Teatro San Martín 2012-09-28 21-02-21.jpg](https://commons.wikimedia.org/wiki/File:Teatro_San_Mart%C3%ADn_2012-09-28_21-02-21.jpg) — ebol94 — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- Jockey Club: [Jockey Club Tucuman.jpg](https://commons.wikimedia.org/wiki/File:Jockey_Club_Tucuman.jpg) — Jmmuguerza — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- ex Hotel Plaza: [Hotel Plaza (San Miguel de Tucuman).JPG](https://commons.wikimedia.org/wiki/File:Hotel_Plaza_(San_Miguel_de_Tucuman).JPG) — Robertoe — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- Caja Popular de Ahorros: [Jockey Club y entorno.jpg](https://commons.wikimedia.org/wiki/File:Jockey_Club_y_entorno.jpg) — Luis sreynoso — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- Federación Económica: [Federación Económica de Tucumán.JPG](https://commons.wikimedia.org/wiki/File:Federaci%C3%B3n_Econ%C3%B3mica_de_Tucum%C3%A1n.JPG) — Robertoe — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- Casa Padilla: [Casa Padilla - Tucumán - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Casa_Padilla_-_Tucum%C3%A1n_-_panoramio.jpg) — bullit — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- Basílica de La Merced: [Basílica de la Merced, Tucumán 2.jpg](https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_la_Merced,_Tucum%C3%A1n_2.jpg) — Jmmuguerza — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Teatro Mercedes Sosa: [Teatro Mercedes Sosa, Tucumán.jpg](https://commons.wikimedia.org/wiki/File:Teatro_Mercedes_Sosa,_Tucum%C3%A1n.jpg) — Jmmuguerza — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Estación Mitre: [Estación del Ferrocarril Mitre de San Miguel de Tucumán.jpg](https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_del_Ferrocarril_Mitre_de_San_Miguel_de_Tucum%C3%A1n.jpg) — Dario Alpern — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Museo Timoteo Navarro: [Timoteo Navarro Museum of Art - Congreso de Tucumán 200 años de arte argentino (28010444225).jpg](https://commons.wikimedia.org/wiki/File:Timoteo_Navarro_Museum_of_Art_-_Congreso_de_Tucum%C3%A1n_200_a%C3%B1os_de_arte_argentino_(28010444225).jpg) — Secretaría de Cultura de la Nación — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- Secretaría de Hacienda (ex Banco Provincia): [Sala Bicentenario, Tucuman.jpg](https://commons.wikimedia.org/wiki/File:Sala_Bicentenario,_Tucuman.jpg) — Jmmuguerza — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Casa Nougués (Ente Tucumán Turismo): [Casa del Turista 2.JPG](https://commons.wikimedia.org/wiki/File:Casa_del_Turista_2.JPG) — Constanza Benintende — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- Texturas de detalle de revoque y hormigón: [Poly Haven](https://polyhaven.com) (painted_plaster_wall, grey_plaster_02, concrete_wall_008, concrete_wall_004), CC0.
+- **Módulos de fachada de los edificios comunes (dist/facade-data.js, fuente en tools/raw/facademods).** Son recortes rectificados y retocados de estos archivos de Wikimedia Commons, y los derivados de fotos CC BY-SA se comparten bajo la misma licencia. El detalle de cada módulo está en tools/raw/facademods/CREDITS.md.
+- s0_0, s0_1: [Museo de Arte Sacro, Tucumán.jpg](https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Sacro,_Tucum%C3%A1n.jpg) — Jmmuguerza — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s0_2, s1_1: [Altos de Ezcurra.JPG](https://commons.wikimedia.org/wiki/File:Altos_de_Ezcurra.JPG) — Elsapucai — Public domain
+- s0_3: [Altos de Elorriaga .jpg](https://commons.wikimedia.org/wiki/File:Altos_de_Elorriaga_.jpg) — Gabriela Farfan — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s1_0: [Vendejo en strato Necochea, La Boca (Bonaero) 01.jpg](https://commons.wikimedia.org/wiki/File:Vendejo_en_strato_Necochea,_La_Boca_(Bonaero)_01.jpg) — RG72 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s1_2: [Street in BA 35.JPG](https://commons.wikimedia.org/wiki/File:Street_in_BA_35.JPG) — Anastasiya Lvova — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- s1_3: [Drugstore Funky (5423152561).jpg](https://commons.wikimedia.org/wiki/File:Drugstore_Funky_(5423152561).jpg) — Liam Quinn from Canada — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- s2_0: [Facultad de Ciencias Económicas Universidad Nacional de Córdoba 2011-06-29.jpg](https://commons.wikimedia.org/wiki/File:Facultad_de_Ciencias_Econ%C3%B3micas_Universidad_Nacional_de_C%C3%B3rdoba_2011-06-29.jpg) — Alakasam — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- s2_1: [Deheza 4868 saavedra caba.jpg](https://commons.wikimedia.org/wiki/File:Deheza_4868_saavedra_caba.jpg) — Fernando Martello — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s2_2, s2_3: [Edificio serene en florida oeste.jpg](https://commons.wikimedia.org/wiki/File:Edificio_serene_en_florida_oeste.jpg) — Fernando Martello — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s3_0, s3_1, s3_2, s3_3: [Av. Juana Manso, Puerto Madero, Buenos Aires (28342418873).jpg](https://commons.wikimedia.org/wiki/File:Av._Juana_Manso,_Puerto_Madero,_Buenos_Aires_(28342418873).jpg) — Andrew Milligan sumo — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- s4_0: [Casa Tacuarí 834, Constitución.jpg](https://commons.wikimedia.org/wiki/File:Casa_Tacuar%C3%AD_834,_Constituci%C3%B3n.jpg) — Roberto Fiadone — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- s4_1, s4_3: [Casas en Barrio La Nave, Caballito, Buenos Aires 11.jpg](https://commons.wikimedia.org/wiki/File:Casas_en_Barrio_La_Nave,_Caballito,_Buenos_Aires_11.jpg) — Roberto Fiadone — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s4_2: [Casas en Barrio La Nave, Caballito, Buenos Aires 09.jpg](https://commons.wikimedia.org/wiki/File:Casas_en_Barrio_La_Nave,_Caballito,_Buenos_Aires_09.jpg) — Roberto Fiadone — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s5_0, s5_1: [Seminario Mayor de Tucumán 05.jpg](https://commons.wikimedia.org/wiki/File:Seminario_Mayor_de_Tucum%C3%A1n_05.jpg) — Laura Fiorucci — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- s5_2, s5_3: [Buenos Aires - Barracas - E.T. 10 - 20071215.jpg](https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Barracas_-_E.T._10_-_20071215.jpg) — Taken by the uploader, w:es:Usuario:Barcex — [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/)
+- s6_0, s6_1: [Calle Jorge Luis Borges, Buenos Aires 05.jpg](https://commons.wikimedia.org/wiki/File:Calle_Jorge_Luis_Borges,_Buenos_Aires_05.jpg) — ProtoplasmaKid — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- s6_2, s6_3: [Edificio en Recoleta.JPG](https://commons.wikimedia.org/wiki/File:Edificio_en_Recoleta.JPG) — Gelpgim22 (Sergio Panei Pirau) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- s7_0, s7_1: [Comisión Nacional Electoral - Buenos Aires.JPG](https://commons.wikimedia.org/wiki/File:Comisi%C3%B3n_Nacional_Electoral_-_Buenos_Aires.JPG) — Banfield — [CC BY-SA 2.5 ar](https://creativecommons.org/licenses/by-sa/2.5/ar/deed.en)
+- s7_2, s7_3: [Club del Progreso, Sarmiento 1334.jpg](https://commons.wikimedia.org/wiki/File:Club_del_Progreso,_Sarmiento_1334.jpg) — Roberto Fiadone — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+
+[Licencia de Three.js](dist/THREE-LICENSE.txt) · [Licencia de Earcut](dist/EARCUT-LICENSE.txt)
